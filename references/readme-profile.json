@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 341｜Second World: keeps the photo and lets its one cleverest visual opening — a line, an edge, a shadow, a gesture or a direction of force — cross the midline and keep happening on warm off-white paper below, so photo and drawing read as one continuous scene; a few tiny black line-drawn figures actually take part, using, fixing, misreading or finishing what the photo started, with lots of whitespace, a light collage feel and quiet surreal wit, plus one short handwritten English aside that is always in English. Because the idea depends on the photo flowing into the drawing, it works best as a comparison image. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-341 or asks for photo-meets-doodle surrealism, line figures interacting with a photo or a playful photo extension.",
-  "short_description": "第二世界：让照片里的一处契机越过中线，在米白纸面上由黑线小人接着把事情做完",
+  "short_description": "半幅实景照·视觉同构·涂鸦拍立得：让照片里的一处契机越过中线，在米白纸面上由黑线小人接着把事情做完",
   "zh-CN": {
-    "name": "第二世界",
+    "name": "半幅实景照·视觉同构·涂鸦拍立得",
+    "old_name": "第二世界",
+    "open": "铁轨、楼梯和瀑布越过中线，在米白纸上变成游乐场。几个黑线小人正钻进去玩。",
+    "points": [
+      {
+        "title": "一跳进了另一片天",
+        "text": "泳池跳板那张，亮蓝水面衬着白跳板，下半换成米白纸和云朵。视线从亮蓝落下，再顺着斜板往右上走。板头那点红泳裤最跳，眼睛最后刚好停在小人身上。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "台阶底下接了条滑梯",
+        "text": "户外台阶那张，纸面沿金属栏杆斜切，手绘滑槽从底边接出来。上面行人一步步往上走，下面小人举着手往下冲。爬楼的费劲撞上滑梯的轻松，笑点就出来了。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "写提示词时别重画照片，也舍掉多余装饰。只挑一条走势或边界，让它越过中线换个用途。这样上下两半才能接成一件事，不散成两张图。",
+    "trick_prompt": "上下1:1，上半保留摄影，下半暖米白纸面。让一条走势或边界越过中线转成手绘，加极少量黑线小人，配一句英文手写。",
+    "when": "有明确走向的日常照都合适：铁轨、楼梯、跳水板或晾衣绳。",
     "tagline": "让照片里最聪明的一处契机越过中线，在纸面上继续发生。",
     "look": "原照片基本不动，只找出其中一个“还能继续”的地方：一根绳、一道影子、一段边界或一个动作方向。它越过中线，延伸到下方暖米白的纸面上，被继续画完、换了用途，或被推向一个意想不到的结果，照片和手绘合起来是同一个画面。下方大片留白，只有极少量黑色线稿小人，他们真正参与这件事，像在使用、修补或误读照片里的东西。画面里只有一句简短的英文手写旁白，像随手写下的观察。",
     "traits": [
